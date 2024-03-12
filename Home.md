@@ -1,3 +1,9 @@
-Welcome to the Frontend_Web wiki!
+# Wiki del repositorio Frontend_Web
 
-[link](Segunda)
+### Normas
+> - Solo se harán commits sobre la rama develop si compila.
+> - Solo se hará commit sobre la rama main si la aplicación es estable. Se hablará con el grupo cuando se vaya a hacer.
+
+## Indice de la WIKI
+
+- [Segunda](Segunda)
