@@ -10,7 +10,7 @@ La pagina principal sería `https://unizar-30226-2024-07.github.io/Frontend_Web`
 
 1. Crear un archivo 404.html en la carpeta public
 
-´´´html
+```html
 <!DOCTYPE html>
 <html>
   <head>
@@ -38,11 +38,11 @@ La pagina principal sería `https://unizar-30226-2024-07.github.io/Frontend_Web`
   </head>
   <body></body>
 </html>
-´´´
+```
 
 2. Añadir este script debajo de la etiqueta head del index.html
 
-´´´html
+```html
 <script type="text/javascript">
   (function (l) {
     if (l.search[1] === "/") {
@@ -57,4 +57,4 @@ La pagina principal sería `https://unizar-30226-2024-07.github.io/Frontend_Web`
     }
   })(window.location);
 </script>
-´´´
+```
