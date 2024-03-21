@@ -1,6 +1,6 @@
 Para que una pagina de un listado (por ejemplo la pagina donde se listan las solicitudes de amigos), cuando se acepta o rechaza una amistad, ese cuadradito del usuario debereía desaparecer de la lista. Si no se utiliza un `context` no desaparecerá al menos que se refresque la pagina. Es decir, al menos que se vuelva a renderizar la página y en su defecto vuelva a llamar a la API para que devuelva el listado de solicitues de amigos, donde ahí ya no estará esa solicitud aceptada o rechazada anteriormente.
 
-Para conseguir que al eliminar o añadir algo a la lista aparezca automáticamente, hay que utilizar el `context`. A continuación voy a pegar algunos ejemplos de como crearlo y utilizarlo. En este repositorio [Respositorio_Ejemplo](https://www.youtube.com/playlist?list=PL4cUxeGkcC9iJ_KkrkBZWZRHVwnzLIoUE), tenéis todo el código. Dicho repositorio está sacado de este curso (si tenéis dudas mirad el vídeo donde lo explican)
+Para conseguir que al eliminar o añadir algo a la lista aparezca automáticamente, hay que utilizar el `context`. A continuación voy a pegar algunos ejemplos de como crearlo y utilizarlo. En este repositorio [Respositorio_Ejemplo](https://github.com/Flavio-Tolosana/MERN-Stack-Tutorial), tenéis todo el código. Dicho repositorio está sacado de este curso (si tenéis dudas mirad el vídeo donde lo explican) [Videos](https://www.youtube.com/playlist?list=PL4cUxeGkcC9iJ_KkrkBZWZRHVwnzLIoUE)
 
 ---
 
