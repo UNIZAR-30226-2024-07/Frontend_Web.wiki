@@ -8,7 +8,7 @@ import axios from '../api/axios'
 ## Ejemplo POST
 
 ```js
-const response = axios.post('/user/login', {
+const response = await axios.post('/user/login', {
    nick: "Usuario1",
    password: "Usuario1"
 })
