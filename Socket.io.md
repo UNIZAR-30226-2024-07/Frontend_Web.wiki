@@ -143,11 +143,6 @@ const PruebaMatch = () => {
     useEffect(() => {
         socket = io(endPoint)
 
-        socket.on("SC", () => {
-            console.log("SC recibido")
-            setTituloVisible(!tituloVisible)
-        })
-
         socket.on("starting public board", (boardId) => {
             console.log("Que empieza la partida")
             setTituloVisible(!tituloVisible)
