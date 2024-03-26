@@ -12,6 +12,7 @@
 - [Crear un context y utilizarlo](Crear_Context)
 - [Como utilizar AuthContext. Obtener información del usuario sin hacer petición a la api rest](Utilizar_AuthContext)
 - [Webs para crear componentes en React](Webs_crear_componentes)
+- [Socket.io](Socket.io)
 
 ### Soluciones a problemas ya resueltos
 
