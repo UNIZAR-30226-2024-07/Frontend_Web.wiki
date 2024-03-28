@@ -32,7 +32,6 @@ tournamentID = ... // ID del torneo que se quiere jugar
 round = ... // Ronda en la que se va a jugar el torneo: 8, 4, 2 ó 1
 userID = ... // ID del usuario que solicita jugar
 socket.emit("enter tournament board", { body: { tournamentId: tournamentID, 
-                                                round: round,
                                                 userId: userID }})
 ```
 
