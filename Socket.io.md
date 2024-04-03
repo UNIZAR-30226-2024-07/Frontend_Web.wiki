@@ -78,6 +78,55 @@ socket.on("starting private board", (boardId) => {
 ```
 
 ---
+# Funcionamiento Chat
+## Envío de mensaje
+```jsx
+const sendMessage = async (event) => {
+    socket.emit("new private message", { body: { boardId: boardId,
+                                                 userId: user._id,
+                                                 message: newMessage }})
+    setNewMessage("")
+}
+```
+
+## Recibo de mensajes
+```jsx
+useEffect(() => {
+    socket.on("new message", (args) => {
+        const message = args.message
+        const name = args.name
+        const userId = args.userId
+    
+        setMessages(prevMessages => [
+            ...prevMessages,
+            { message, name, userId }
+        ])
+    })
+}, [])
+```
+
+```jsx
+<div>
+   {/* Renderizar cada mensaje */}
+   {messages.map((message, index) => (
+      <div className="message" key={index}>
+         <p className="emitter">{message.userId === user._id ? 'Yo' : message.name }</p>
+         <p className="content">{message.message}</p>
+      </div>
+   ))}
+</div>
+                
+<form>
+   <input
+      type="text"
+      value={newMessage}
+      onChange={(e) => setNewMessage(e.target.value)}
+   />
+   <button onClick={(e) => sendMessage(e)}> Enviar </button>
+</form>
+```
+
+---
 # Ejemplo
 
 ```jsx
