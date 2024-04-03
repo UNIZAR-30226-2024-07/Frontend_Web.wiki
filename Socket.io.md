@@ -224,7 +224,6 @@ const PruebaMatch = () => {
                 return console.error(response.data)
             }
 
-            console.log(response)
 
             socket.emit("enter tournament board", { body: { tournamentId: torneo._id,
                                                             userId: user._id }})
@@ -245,13 +244,9 @@ const PruebaMatch = () => {
 
     const sendMessage = async (event) => {
         event.preventDefault()
-        console.log("ID Board: " + boardId)
-        console.log("Mensaje: " + newMessage)
-        console.log("ID User: " + user._id)    
         socket.emit("new private message", { body: { boardId: boardId,
                                                      userId: user._id,
                                                      message: newMessage }})
-        console.log(messages)
         setNewMessage("")
     }
 
@@ -259,29 +254,24 @@ const PruebaMatch = () => {
         socket = io(constants.dirApi)
 
         socket.on("starting public board", (boardId) => {
-            console.log("Que empieza la partida")
             setPage(2)
             setBoardId(boardId)
         })
 
         socket.on("starting private board", (boardId) => {
-            console.log("Partida Privada a punto de comenzar")
             setPage(2)
             setBoardId(boardId)
         })
 
         socket.on("starting tournament board", (boardId) => {
-            console.log("Partida de torneo a punto de comenzar")
             setPage(2)
             setBoardId(boardId)
         })
 
         socket.on("new message", (args) => {
-            console.log("Llega mensaje")
             const message = args.message
             const name = args.name
             const userId = args.userId
-            console.log(name)
             // Se añade al messages el mensaje message junto con su emisor
             // 'userId' si no es el mismo usuario
             setMessages(prevMessages => [
@@ -375,7 +365,6 @@ const PruebaMatch = () => {
                     />
                     <button onClick={(e) => sendMessage(e)}> Enviar </button>
                 </form>
-
             </div>
         )}
         </>
@@ -383,4 +372,5 @@ const PruebaMatch = () => {
 }
 
 export default PruebaMatch
+
 ```
